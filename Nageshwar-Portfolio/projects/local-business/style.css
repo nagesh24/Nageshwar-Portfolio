@@ -1,0 +1,48 @@
+:root {
+    --bg-color: #fcfcfc;
+    --text-main: #333;
+    --gold: #cfaa71;
+    --gold-hover: #b59260;
+    --font-head: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg-color); color: var(--text-main); font-family: var(--font-body); }
+a { text-decoration: none; color: inherit; }
+
+.local-nav { display: flex; justify-content: space-between; align-items: center; padding: 30px 8%; position: absolute; width: 100%; z-index: 10; color: white; }
+.logo { font-family: var(--font-head); font-size: 2rem; font-weight: 600; font-style: italic; }
+.nav-right { display: flex; gap: 30px; align-items: center; }
+.nav-right a { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+
+.btn-gold {
+    background: var(--gold); color: white; padding: 12px 24px; border-radius: 2px;
+    font-weight: 400; transition: 0.3s; border: none; cursor: pointer;
+}
+.btn-gold:hover { background: var(--gold-hover); }
+.btn-gold.large { padding: 15px 35px; font-size: 1rem; }
+
+.local-hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?fit=crop&w=1600&q=80') center/cover;
+    display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+.hero-content { max-width: 800px; padding: 0 20px; }
+.hero-content h1 { font-family: var(--font-head); font-size: 4.5rem; margin-bottom: 20px; font-weight: 400; line-height: 1.1; }
+.hero-content p { font-size: 1.2rem; margin-bottom: 40px; font-weight: 300; letter-spacing: 0.5px; }
+
+.services { padding: 120px 8%; max-width: 1000px; margin: 0 auto; }
+.section-heading { text-align: center; margin-bottom: 60px; }
+.subtitle { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: 0.85rem; display: block; margin-bottom: 10px; }
+.section-heading h2 { font-family: var(--font-head); font-size: 3rem; font-weight: 400; }
+
+.service-list { display: flex; flex-direction: column; gap: 30px; }
+.service-row { display: flex; align-items: baseline; font-size: 1.3rem; }
+.service-row .name { font-family: var(--font-head); }
+.service-row .line { flex: 1; border-bottom: 1px dashed #ccc; margin: 0 15px; }
+.service-row .price { color: var(--gold); font-weight: 700; font-size: 1.1rem; }
+
+.banner { padding: 100px 5%; background: #111; color: white; text-align: center; }
+.banner h2 { font-family: var(--font-head); font-weight: 400; font-style: italic; font-size: 2.2rem; margin-bottom: 20px; max-width: 800px; margin: 0 auto 20px;}
+.banner p { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; }

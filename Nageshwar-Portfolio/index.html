@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nageshwar Gupta | Web Developer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">NAGESHWAR GUPTA</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#how-i-build">How I Build</a></li>
+                <li><a href="#about">About Me</a></li>
+            </ul>
+            <div class="nav-cta-wrapper">
+                <a href="mailto:nageshwar.connect@gmail.com?subject=Booking%20a%20Strategy%20Call" class="btn btn-primary">Book a Call</a>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero premium-hero">
+        <div class="hero-halo"></div> <!-- Central glow behind subject -->
+        
+        <div class="hero-center-portrait">
+            <img src="public/images/media__1775247555096.jpg" alt="Nageshwar Gupta" class="hero-img-blend" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=400&q=80';">
+        </div>
+
+        <div class="premium-hero-content fade-in-up">
+            <div class="hero-left-text">
+                <span class="hero-eyebrow">Hey, I'm</span>
+                <h1 class="hero-massive-title">NAGESHWAR<br>GUPTA</h1>
+            </div>
+            
+            <div class="hero-right-text">
+                <h3 class="hero-tagline">I build websites that don't just look good — <span class="hero-accent">they convert.</span></h3>
+                <p class="hero-desc">High-performance digital experiences designed to turn visitors into clients.</p>
+                <a href="mailto:nageshwar.connect@gmail.com?subject=Let's%20Work%20Together" class="hero-cta">
+                    <span>Let's Work Together</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="premium-hero-footer fade-in-up">
+            <div class="hero-feature-item">
+                <span class="feature-num"># 01</span>
+                <span class="feature-text">UI/UX Design</span>
+            </div>
+            <div class="hero-feature-item">
+                <span class="feature-num"># 02</span>
+                <span class="feature-text">Frontend Eng.</span>
+            </div>
+            <div class="hero-feature-item">
+                <span class="feature-num"># 03</span>
+                <span class="feature-text">Web Apps</span>
+            </div>
+            <div class="hero-feature-item">
+                <span class="feature-num"># 04</span>
+                <span class="feature-text">Optimization</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Insight Section -->
+    <section id="insight" class="insight section">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">The Problem</h5>
+            <h2 class="section-title">What Most Websites Get Wrong</h2>
+            <p>90% of business websites are built to look good, but fail to actually convert visitors into paying clients.</p>
+        </div>
+        <div class="insight-grid">
+            <div class="insight-card scroll-reveal" style="border-top-color: rgba(255, 255, 255, 0.5);">
+                <div class="creative-icon">
+                    <svg viewBox="0 0 100 100" class="spinner-svg">
+                        <circle cx="50" cy="50" r="40" stroke="rgba(255, 255, 255, 0.1)" stroke-width="8" fill="none" />
+                        <circle cx="50" cy="50" r="40" stroke="#ffffff" stroke-width="8" fill="none" stroke-dasharray="250" stroke-dashoffset="200" class="spinner-path" />
+                    </svg>
+                </div>
+                <h3>Slow Load Times</h3>
+                <p>Users abandon sites that take more than 3 seconds to load. You lose leads instantly.</p>
+            </div>
+            <div class="insight-card scroll-reveal delay-1" style="border-top-color: rgba(255, 51, 51, 0.6);">
+                <div class="creative-icon">
+                    <svg viewBox="0 0 100 100" class="nav-svg">
+                        <path d="M 20 80 L 40 20 L 70 80 L 90 20" stroke="rgba(255, 51, 51, 0.2)" stroke-width="6" fill="none" stroke-linejoin="round"/>
+                        <circle cx="20" cy="80" r="8" fill="#ff3333" class="nav-dot"/>
+                    </svg>
+                </div>
+                <h3>Confusing Navigation</h3>
+                <p>If users don't know where to click within 5 seconds, they leave and find a competitor.</p>
+            </div>
+            <div class="insight-card scroll-reveal delay-2" style="border-top-color: rgba(255, 85, 0, 0.6);">
+                <div class="creative-icon">
+                    <svg viewBox="0 0 100 100" class="mobile-svg">
+                        <rect x="30" y="15" width="40" height="70" rx="6" stroke="#ff5500" stroke-width="6" fill="none" />
+                        <line x1="45" y1="22" x2="55" y2="22" stroke="#ff5500" stroke-width="4" stroke-linecap="round" />
+                        <circle cx="50" cy="77" r="3" fill="#ff5500" />
+                    </svg>
+                </div>
+                <h3>Poor Mobile Experience</h3>
+                <p>Over 60% of traffic is mobile. A broken mobile UI means burning half your marketing budget.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-darker">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">Services</h5>
+            <h2 class="section-title">What I Do Best</h2>
+        </div>
+        <div class="services-list-container">
+            <!-- Service Row 1 -->
+            <a href="#contact" class="service-row scroll-reveal">
+                <div class="service-number">01</div>
+                <div class="service-content">
+                    <h3 class="service-row-title">Website Design</h3>
+                    <p class="service-row-desc">Creating visually stunning, user-centric interfaces that match your brand's unique identity.</p>
+                </div>
+                <div class="service-row-action">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <!-- Service Row 2 -->
+            <a href="#contact" class="service-row scroll-reveal delay-1">
+                <div class="service-number">02</div>
+                <div class="service-content">
+                    <h3 class="service-row-title">Web Development</h3>
+                    <p class="service-row-desc">Building fast, responsive, and secure fully-custom web applications from the ground up.</p>
+                </div>
+                <div class="service-row-action">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <!-- Service Row 3 -->
+            <a href="#contact" class="service-row scroll-reveal delay-2">
+                <div class="service-number">03</div>
+                <div class="service-content">
+                    <h3 class="service-row-title">MVP Development</h3>
+                    <p class="service-row-desc">Turning your startup idea into a working product fast, without compromising on quality.</p>
+                </div>
+                <div class="service-row-action">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+
+            <!-- Service Row 4 -->
+            <a href="#contact" class="service-row scroll-reveal delay-3">
+                <div class="service-number">04</div>
+                <div class="service-content">
+                    <h3 class="service-row-title">Product Strategy</h3>
+                    <p class="service-row-desc">Consulting on tech stack, user journeys, and scalable architecture before we write code.</p>
+                </div>
+                <div class="service-row-action">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+            </a>
+        </div>
+        <div class="section-footer-cta text-center scroll-reveal" style="margin-top: 50px;">
+            <a href="mailto:nageshwar.connect@gmail.com?subject=Booking%20a%20Strategy%20Call" class="btn btn-primary btn-large">Book a Strategy Call</a>
+        </div>
+    </section>
+    <!-- Transformation Section -->
+    <section id="transformation" class="transformation section bg-darker">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">Transformation</h5>
+            <h2 class="section-title">The Results</h2>
+            <p>We take you from outdated and confusing, to premium and high-converting.</p>
+        </div>
+        <div class="transformation-container">
+            <div class="before-card scroll-reveal" data-tilt data-tilt-max="5">
+                <div class="badge-status error">BEFORE</div>
+                <div class="metrics">
+                    <p><i class="fas fa-arrow-down shadow-icon"></i> Low Conversion Rate</p>
+                    <p><i class="fas fa-clock shadow-icon"></i> Slow 8s Load Time</p>
+                    <p><i class="fas fa-user-times shadow-icon"></i> High Bounce Rate</p>
+                </div>
+            </div>
+            <div class="arrow-divider scroll-reveal delay-1"><i class="fas fa-chevron-right"></i></div>
+            <div class="after-card scroll-reveal delay-2" data-tilt data-tilt-max="5">
+                <div class="badge-status success">AFTER</div>
+                <div class="metrics">
+                    <p><i class="fas fa-arrow-up status-icon-up"></i> <span class="counter" data-target="400">0</span>% More Leads</p>
+                    <p><i class="fas fa-bolt status-icon-bolt"></i> Instant <span class="counter" data-target="0.8">0</span>s Load Time</p>
+                    <p><i class="fas fa-user-check status-icon-check"></i> High Engagement</p>
+                </div>
+                <a href="#contact" class="btn btn-primary" style="margin-top: 20px;">Achieve This <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="work" class="portfolio section">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">Selected Work</h5>
+            <h2 class="section-title">Featured Projects</h2>
+            <p>Explore some of the fully functional mockups designed to demonstrate my capability.</p>
+        </div>
+        
+        <div class="portfolio-showcase">
+            <!-- Project 1 -->
+            <div class="showcase-row scroll-reveal">
+                <a href="projects/saas/index.html" class="showcase-img-container" target="_blank" data-tilt data-tilt-max="5" data-tilt-perspective="1000">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?fit=crop&w=800&q=80" alt="SaaS Project" class="showcase-img">
+                    <div class="project-overlay">
+                        <span>View Live Demo <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+                <div class="showcase-content">
+                    <div class="project-eyebrow">01 / FEATURED MOCKUP</div>
+                    <h3 class="project-massive-title">Nexus SaaS Landing</h3>
+                    <p class="project-desc">Modern startup vibe with incredibly immersive glassmorphism UI. Fully responsive frontend architecture optimized for extremely high conversion rates.</p>
+                    <div class="showcase-tags">
+                        <span class="glass-tag">HTML</span>
+                        <span class="glass-tag">CSS</span>
+                        <span class="glass-tag">JS</span>
+                    </div>
+                    <a href="projects/saas/index.html" target="_blank" class="link-cta mt-4">View Live Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <!-- Project 2 (Reverse) -->
+            <div class="showcase-row reverse scroll-reveal delay-1">
+                <a href="projects/local-business/index.html" class="showcase-img-container" target="_blank" data-tilt data-tilt-max="5" data-tilt-perspective="1000">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?fit=crop&w=800&q=80" alt="Salon Project" class="showcase-img">
+                    <div class="project-overlay">
+                        <span>View Live Demo <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+                <div class="showcase-content">
+                    <div class="project-eyebrow">02 / LOCAL BUSINESS</div>
+                    <h3 class="project-massive-title">Glow Salon & Booking</h3>
+                    <p class="project-desc">An elegant and fluid local business web experience. Focuses heavily on robust typography, premium spacing, and an intuitive service booking UI.</p>
+                    <div class="showcase-tags">
+                        <span class="glass-tag">Responsive</span>
+                        <span class="glass-tag">UI Design</span>
+                    </div>
+                    <a href="projects/local-business/index.html" target="_blank" class="link-cta mt-4">View Live Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="showcase-row scroll-reveal">
+                <a href="projects/creator/index.html" class="showcase-img-container" target="_blank" data-tilt data-tilt-max="5" data-tilt-perspective="1000">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?fit=crop&w=800&q=80" alt="Creator Project" class="showcase-img">
+                    <div class="project-overlay">
+                        <span>View Live Demo <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+                <div class="showcase-content">
+                    <div class="project-eyebrow">03 / INFLUENCER SITE</div>
+                    <h3 class="project-massive-title">Creator Personal Brand</h3>
+                    <p class="project-desc">A high-contrast, heavily visual personal brand asset meant for large-scale influencers. Dominant typography paired with brutalist design principles.</p>
+                    <div class="showcase-tags">
+                        <span class="glass-tag">Branding</span>
+                        <span class="glass-tag">Animations</span>
+                    </div>
+                    <a href="projects/creator/index.html" target="_blank" class="link-cta mt-4">View Live Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 4 (Reverse) -->
+            <div class="showcase-row reverse scroll-reveal delay-1">
+                <a href="projects/dashboard/index.html" class="showcase-img-container" target="_blank" data-tilt data-tilt-max="5" data-tilt-perspective="1000">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?fit=crop&w=800&q=80" alt="Dashboard UI" class="showcase-img">
+                    <div class="project-overlay">
+                        <span>View Live Demo <i class="fas fa-external-link-alt"></i></span>
+                    </div>
+                </a>
+                <div class="showcase-content">
+                    <div class="project-eyebrow">04 / WEB APPLICATION</div>
+                    <h3 class="project-massive-title">Analytics Dashboard UI</h3>
+                    <p class="project-desc">A highly complex SaaS layout proving deep frontend engineering skills. Features massive data tables, charting elements, and intricate responsive sidebar navigation.</p>
+                    <div class="showcase-tags">
+                        <span class="glass-tag">Data Viz</span>
+                        <span class="glass-tag">Admin Panel</span>
+                    </div>
+                    <a href="projects/dashboard/index.html" target="_blank" class="link-cta mt-4">View Live Demo <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How I Build Section -->
+    <section id="how-i-build" class="process section bg-darker">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">Process</h5>
+            <h2 class="section-title">How I Build</h2>
+            <p>From idea to final product, a systematic approach to guaranteeing high-end delivery.</p>
+        </div>
+        
+        <div class="process-timeline">
+            <div class="process-step scroll-reveal" data-tilt data-tilt-max="5" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                <div class="step-number">01</div>
+                <h3>Strategy & Discovery</h3>
+                <p>We kick off with a deep dive into your business goals, target audience, and tech infrastructure. No coding until the blueprint is perfect.</p>
+                <a href="#contact" class="link-cta">Plan It <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="process-step scroll-reveal delay-1" data-tilt data-tilt-max="5" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                <div class="step-number">02</div>
+                <h3>UI/UX Design</h3>
+                <p>Translating strategy into high-fidelity mockups. I craft pixel-perfect, conversion-optimized interfaces that command premium authority.</p>
+                <a href="#contact" class="link-cta">Design It <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="process-step scroll-reveal delay-2" data-tilt data-tilt-max="5" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                <div class="step-number">03</div>
+                <h3>Full-Stack Eng.</h3>
+                <p>Writing clean, scalable code. Whether it's React, Node, or Vanilla JS, the focus is on speed, security, and flawless architecture.</p>
+                <a href="#contact" class="link-cta">Code It <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="process-step scroll-reveal delay-3" data-tilt data-tilt-max="5" data-tilt-glare="true" data-tilt-max-glare="0.1">
+                <div class="step-number">04</div>
+                <h3>Launch & Scale</h3>
+                <p>Rigorous testing followed by a seamless deployment. I ensure your platform is built to handle traffic and scale effortlessly.</p>
+                <a href="#contact" class="link-cta">Launch It <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="text-center scroll-reveal" style="margin-top: 40px;">
+            <a href="mailto:nageshwar.connect@gmail.com?subject=Start%20The%20Process" class="btn btn-outline btn-large">Start The Process</a>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section bg-darker">
+        <div class="section-header scroll-reveal">
+            <h5 class="section-subtitle">Testimonials</h5>
+            <h2 class="section-title">What Clients Say</h2>
+        </div>
+        <div class="testimonial-slider scroll-reveal">
+            <div class="testimonial-card">
+                <div class="quote"><i class="fas fa-quote-left"></i></div>
+                <p>"Nageshwar didn't just build a website; he built a complete premium experience for our brand. Our conversion rate increased by 40%."</p>
+                <div class="author">
+                    <h4>Sarah Jenkins</h4>
+                    <span>Founder, TechNova</span>
+                </div>
+            </div>
+            <div class="testimonial-card hidden">
+                <div class="quote"><i class="fas fa-quote-left"></i></div>
+                <p>"An absolute professional. Delivered an MVP that felt like a series A product. Clean code and immaculate attention to detail."</p>
+                <div class="author">
+                    <h4>David Chen</h4>
+                    <span>CEO, StartupFlow</span>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button id="prev-test"><i class="fas fa-arrow-left"></i></button>
+            <button id="next-test"><i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="about-container">
+            <div class="about-image scroll-reveal" data-tilt data-tilt-max="10" data-tilt-speed="400">
+                <img src="public/images/media__1775247555100.jpg" alt="Nageshwar - Developer" onerror="this.src='https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?fit=crop&w=800&q=80';">
+            </div>
+            <div class="about-text scroll-reveal">
+                <h5 class="section-subtitle">About Me</h5>
+                <h2 class="section-title aesthetic-text">Crafting experiences that<br>don’t just impress — <span class="perform-highlight">they perform.</span></h2>
+                <p>I specialize in bridging the gap between exceptional design and flawless execution. By focusing on modern aesthetics and robust architecture, I deliver full-stack solutions that users love.</p>
+                <p>Whether you need a sleek landing page, a complex robust startup MVP, or a high-end personal brand website, I treat every project as a premium product.</p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3><span class="counter" data-target="50">0</span>+</h3>
+                        <p>Projects Delivered</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3><span class="counter" data-target="100">0</span>%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+                
+                <div class="about-cta-group scroll-reveal delay-1">
+                    <a href="mailto:nageshwar.connect@gmail.com?subject=Booking%20a%20Strategy%20Call" class="btn btn-aesthetic primary-aesthetic">
+                        Let's Build Something <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-aesthetic secondary-aesthetic">
+                        View Tech Stack
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aesthetic Contact Section -->
+    <section id="contact" class="contact-aesthetic section">
+        <div class="marquee-background">
+            <div class="marquee-track">
+                <span>LET'S BUILD TOGETHER — START A PROJECT — BOOK A CALL — MAKE AN IMPACT —</span>
+                <span>LET'S BUILD TOGETHER — START A PROJECT — BOOK A CALL — MAKE AN IMPACT —</span>
+            </div>
+        </div>
+        
+        <div class="contact-glass-container scroll-reveal" data-tilt data-tilt-max="2" data-tilt-glare="true" data-tilt-max-glare="0.1">
+            <div class="glow-effect contact-glow-macro"></div>
+            <h5 class="contact-sup">Next Steps</h5>
+            <h2 class="contact-mega-text">Turn Your Website Into a <br><span class="gradient-text-animate">Sales Machine.</span></h2>
+            <p class="contact-sub">Your website is your business's best salesperson. If it isn't converting, you're losing money every single day. Let's engineer a premium digital experience that commands authority and closes clients on autopilot.</p>
+            
+            <div class="contact-buttons">
+                <a href="mailto:nageshwar.connect@gmail.com?subject=Booking%20a%20Strategy%20Call" class="btn-aesthetic primary-aesthetic">
+                    <span class="btn-text">Instantly Book a Call</span>
+                    <span class="btn-icon">
+                        <i class="fas fa-arrow-right"></i>
+                        <svg class="circle-spin" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"></circle></svg>
+                    </span>
+                </a>
+                <a href="mailto:nageshwar.connect@gmail.com?subject=Inquiry" class="btn-aesthetic secondary-aesthetic">
+                    Drop an Email
+                </a>
+            </div>
+            
+            <div class="contact-trust-bar">
+                <div class="contact-divider"></div>
+                <div class="response-status">
+                    <span class="status-dot-green"></span> Usually responds within 24 hours
+                </div>
+                <div class="contact-socials">
+                    <a href="https://github.com/nagesh24" class="social-box" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nageshwar-kumar-gupta-833b4a1b7/" class="social-box" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://x.com/NageshwarG95439" class="social-box" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>LOCATION</h4>
+                <p class="footer-primary-text">New Delhi, India</p>
+                <p class="footer-sub-text">AVAILABLE WORLDWIDE</p>
+            </div>
+            <div class="footer-col">
+                <h4>MORE INFO</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Projects</a></li>
+                    <li><a href="#how-i-build">My Process</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>SOCIALS</h4>
+                <ul class="footer-links">
+                    <li><a href="https://github.com/nagesh24" target="_blank">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/nageshwar-kumar-gupta-833b4a1b7/" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://x.com/NageshwarG95439" target="_blank">Twitter (X)</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CONTACT</h4>
+                <a href="#contact" class="footer-primary-text email-hover" style="display:block; margin-bottom: 5px;">Get in touch</a>
+                <a href="mailto:nageshwar.connect@gmail.com" class="footer-sub-text email-hover" style="text-transform:none;">nageshwar.connect@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2026 NAGESHWAR GUPTA <span class="separator">/</span> ALL RIGHTS RESERVED
+            </div>
+            <div class="availability-status">
+                <span class="status-dot"></span> CURRENTLY ACCEPTING CLIENTS
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3D Interactions -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Custom logic -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root {
+    --bg: #eceae4;
+    --text: #1a1a1a;
+    --accent: #ff4d00;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Outfit', sans-serif; }
+body { background: var(--bg); color: var(--text); overflow: hidden; }
+
+a { text-decoration: none; color: inherit; }
+
+.creator-wrapper { display: flex; height: 100vh; }
+
+.left-panel { flex: 1; padding: 40px; display: flex; flex-direction: column; position: relative; }
+.right-panel { flex: 1; background: #000; }
+.right-panel img { width: 100%; height: 100%; object-fit: cover; filter: contrast(1.1) saturate(1.2); }
+
+.creator-nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 2rem; font-weight: 900; letter-spacing: -2px; text-transform: uppercase; }
+.socials { display: flex; gap: 20px; font-weight: 800; }
+
+.content { margin: auto 0; max-width: 600px; padding-right: 50px; }
+.content h1 { font-size: 5.5rem; font-weight: 900; line-height: 0.9; letter-spacing: -3px; margin-bottom: 30px; text-transform: uppercase;}
+.highlight { color: var(--accent); }
+.content p { font-size: 1.2rem; font-weight: 300; line-height: 1.6; margin-bottom: 40px; max-width: 400px; }
+
+.cta-group { display: flex; gap: 30px; align-items: center; }
+.btn-solid { background: var(--text); color: var(--bg); padding: 15px 40px; font-weight: 800; text-transform: uppercase; border-radius: 50px; transition: 0.3s; }
+.btn-solid:hover { background: var(--accent); color: white; transform: scale(1.05); }
+.btn-text { font-weight: 800; text-transform: uppercase; font-size: 1.1rem; }
+.btn-text:hover { color: var(--accent); }
+
+.marquee { position: absolute; bottom: 40px; left: 0; width: 100%; overflow: hidden; white-space: nowrap; border-top: 2px solid var(--text); border-bottom: 2px solid var(--text); padding: 10px 0; }
+.marquee-content { display: inline-block; font-weight: 900; font-size: 1.5rem; animation: scroll 15s linear infinite; }
+
+@keyframes scroll {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+@media (max-width: 900px) {
+    .creator-wrapper { flex-direction: column; overflow-y: auto; }
+    .content h1 { font-size: 4rem; }
+    .right-panel { min-height: 500px; }
+}
